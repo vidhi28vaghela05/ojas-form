@@ -1,0 +1,250 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  width: 100%;
+}
+
+
+.top-bar {
+  background: #f7f7f7;
+  border-bottom: 1px solid #ccc;
+  font-size: 15px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+/* Center main regions to match screenshot */
+.top-bar,
+.ojas-header,
+.nav-bar,
+.note,
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.font-controls span {
+  border: 1px solid #999;
+  padding: 2px 6px;
+  margin-left: 4px;
+  background: #fff;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+  width: 100%;
+  background: #fff;
+}
+
+/* tidy up sitemap and font controls */
+.top-bar { align-items: center }
+.top-bar div:first-child { color:#333; font-weight:600 }
+.top-bar .font-controls { display:flex; gap:6px }
+.top-bar .font-controls span { border:1px solid #d9534f; padding:4px 6px; color:#c33; background:#fff }
+
+/* HEADER */
+.ojas-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 2px solid #003366;
+}
+
+.logo img {
+  height: 80px;
+}
+
+.header-text {
+  text-align: left;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #003366;
+  font-weight: bold;
+}
+
+/* Ensure header logos and text align like screenshot */
+.ojas-header { padding:12px 20px }
+.logo img { display:block }
+.header-text { margin: 0 16px }
+
+.header-text p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #003366;
+  color: white;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+
+.navbar span {
+  margin: 0 5px;
+}
+
+/* NOTE */
+.note {
+  color: red;
+  font-size: 12px;
+  padding: 10px 15px;
+}
+
+/* COMMUNICATION DETAILS STYLES */
+.comm-table { width: 100%; border-collapse: collapse; table-layout: fixed }
+.comm-table td { padding: 10px 12px; vertical-align: top }
+.comm-table .label { width: 18%; color:#222 }
+.comm-table .input { width: 32% }
+.comm-table textarea { min-height:56px; resize:vertical }
+.comm-table input[type=text], .comm-table input[type=email], .comm-table select { width: 100%; padding:6px 8px; border:1px solid #d0d7de; border-radius:3px }
+.comm-note { color:#d9534f; font-size:12px; margin-top:6px }
+
+/* keep labels and req star styling consistent */
+.req { color:#d9534f }
+
+/* make section look like screenshot */
+.section { margin:12px; border:1px solid #c7d6e6; background:#fff }
+
+/* Declaration styles */
+.declaration-section .declaration-body { padding:12px }
+.declaration-text { color:#c62828; font-size:15px; line-height:1.5; white-space:pre-line; margin:0 0 10px 0 }
+.decl-choices label { margin-right:18px; font-size:13px }
+
+/* Captcha styles */
+.captcha-row { display:flex; align-items:center; gap:14px; padding:12px }
+.captcha-box { background:#f2b305; padding:8px 16px; font-weight:700; color:#000; border-radius:2px; display:inline-block }
+.captcha-input input { padding:8px; width:180px; border:1px solid #cfcfcf; border-radius:3px }
+
+/* ensure footer save button small and centered */
+.footer { text-align:center; padding:22px 0 }
+.footer .save-btn { background:#5cb85c; padding:6px 18px; border-radius:4px }
+
+/* OTHER DETAILS */
+.other-table { width:100%; border-collapse: collapse; table-layout: fixed }
+.other-table td { padding:10px 12px; vertical-align: top }
+.other-table .label { width: 20%; color:#222 }
+.other-table .input { width: 30% }
+.pc-list { display:flex; flex-wrap:wrap; gap:12px }
+.pc-list label { min-width:200px }
+
+/* make inputs consistent */
+.other-table input[type=text], .other-table select { width: 100%; padding:6px 8px; border:1px solid #d0d7de; border-radius:3px }
+
+/* slightly reduce spacing to fit the dense layout */
+.other-details .section-title { padding:8px 10px }
+
+/* Language + instructions layout */
+.language-upload .section-body.row { display:flex; gap:16px; padding:10px }
+.lang-col { width:62% }
+.instr-col { width:38% }
+.lang-table input.lang-input { background:#efefef; border:1px solid #ddd; padding:6px 8px }
+
+.instr-box { background:#f7d7d9; border:1px solid #f0bfc3; padding:12px; font-size:13px; color:#5a2126 }
+.instr-box ol { margin:8px 0 0 18px }
+
+/* Upload area styles */
+.upload-section .upload-body { padding:10px }
+.note-small { background: #fff; padding:8px; border-left:4px solid #2b78b6; margin-bottom:10px }
+.upload-row { display:flex; gap:10px; align-items:center; margin-bottom:8px }
+.file-input { padding:6px }
+.upload-btn { background:#2b78b6; color:#fff; border:none; padding:8px 12px; border-radius:3px; cursor:pointer }
+.caption { color:#333; font-size:13px }
+
+/* reduce spacing in lang table */
+.lang-table th, .lang-table td { padding:8px }
+
+/* SECTION */
+.section {
+    margin: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.section-title {
+    background-color: #337ab7;
+    color: white;
+    padding: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    margin: -10px -10px 10px -10px;
+}
+
+.personal-details { margin-top: 18px }
+.personal-table { width: 100%; border-collapse: collapse; table-layout: fixed }
+.personal-table td { padding: 12px 12px; vertical-align: top }
+.personal-table td label { display:block; margin-bottom:6px; color:#222; font-size:13px }
+.personal-table td .req { color: #d9534f; margin-left:4px }
+
+.personal-table .col-1 { width: 13% }
+.personal-table .col-2 { width: 20% }
+.personal-table .col-3 { width: 22% }
+
+input[type=text], textarea, select { width: 100%; padding: 7px 8px; font-size: 13px; border: 1px solid #d0d7de; border-radius: 3px }
+
+.radios label { display:inline-block; margin-right: 14px; font-size:13px }
+.radios input { margin-right:6px }
+
+/* make the section look like screenshot with blue border */
+.section { border: 1px solid #c7d6e6; background: #fff }
+
+/* improve select appearance */
+select { height: 34px }
+
+/* FORM */
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td,
+.form-table th {
+    padding: 6px;
+    font-size: 13px;
+}
+
+input[type=text],
+textarea,
+select {
+    width: 95%;
+    padding: 4px;
+    font-size: 13px;
+}
+
+textarea {
+    height: 50px;
+}
+
+/* DECLARATION */
+.declaration-text {
+    color: red;
+    font-size: 13px;
+}
+
+/* CAPTCHA */
+.captcha-box {
+    background: orange;
+    padding: 5px 10px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+}
+
+.save-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 6px 25px;
+    font-size: 14px;
+    cursor: pointer;
+}

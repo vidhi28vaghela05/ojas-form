@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OJAS Online Job Application</title>
+<link rel="stylesheet" href="ojas.css">
+</head>
+<body>
+
+
+<div class="top-bar">
+  <div>SiteMap</div>
+  <div class="font-controls">
+    <span>A-</span>
+    <span>A</span>
+    <span>A+</span>
+  </div>
+</div>
+
+<div class="main-container">
+  <header class="ojas-header">
+    <div class="logo">
+      <img src="satyamev jayte.png" alt="Gujarat Emblem">
+    </div>
+    <div class="header-text">
+      <h1>ONLINE JOB APPLICATION SYSTEM</h1>
+      <p>Government of Gujarat</p>
+    </div>
+
+    <div class="logo">
+      <img src="ojas1.jpg" alt="OJAS Logo">
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    Home
+    <span>|</span> Registration
+    <span>|</span> Online Application
+    <span>|</span> Upload
+    <span>|</span> Fees
+    <span>|</span> Call Letter / Preference
+    <span>|</span> Other Application
+  </nav>
+
+  <!-- NOTE -->
+  <div class="note">
+    * Special Characters not allowed.<br>
+    * indicates mandatory field.
+  </div>
+
+    <!-- PERSONAL DETAILS -->
+    <div class="section personal-details">
+        <div class="section-title">Personal Details (વ્યક્તિગત વિગતો)</div>
+        <table class="form-table personal-table">
+            <tr>
+                <td class="col-1">
+                    <label>Title <span class="req">*</span></label>
+                    <select>
+                        <option>Mr.</option>
+                        <option>Mrs.</option>
+                    </select>
+                </td>
+
+                <td class="col-2">
+                    <label>Surname <span class="req">*</span></label>
+                    <input type="text">
+                </td>
+
+                <td class="col-2">
+                    <label>First Name <span class="req">*</span></label>
+                    <input type="text">
+                </td>
+
+                <td class="col-3">
+                    <label>Father/Husband Name</label>
+                    <input type="text">
+                </td>
+
+                <td class="col-3">
+                    <label>Mother's Name <span class="req">*</span></label>
+                    <input type="text">
+                </td>
+            </tr>
+
+            <tr>
+                <td class="col-1">
+                    <label>Gender <span class="req">*</span></label>
+                    <div class="radios">
+                        <label><input type="radio" name="gender"> Male</label>
+                        <label><input type="radio" name="gender"> Female</label>
+                    </div>
+                </td>
+
+                <td class="col-2">
+                    <label>ReSelect Gender <span class="req">*</span></label>
+                    <div class="radios">
+                        <label><input type="radio" name="rgender"> Male</label>
+                        <label><input type="radio" name="rgender"> Female</label>
+                    </div>
+                </td>
+
+                <td class="col-2">
+                    <label>Date of Birth <span class="req">*</span></label>
+                    <input type="text" placeholder="(dd/mm/yyyy)">
+                </td>
+
+                <td class="col-3">
+                    <label>Marital Status <span class="req">*</span></label>
+                    <div class="radios">
+                        <label><input type="radio" name="marital"> Married</label>
+                        <label><input type="radio" name="marital"> Unmarried</label>
+                        <label><input type="radio" name="marital"> Separated</label>
+                    </div>
+                </td>
+
+                <td class="col-3">
+                    <label>Category <span class="req">*</span></label>
+                    <select>
+                        <option>Select</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- COMMUNICATION DETAILS -->
+    <div class="section communication">
+        <div class="section-title">Communication Details (સੰચાલન વેપારની માહિતી)</div>
+        <table class="form-table comm-table">
+            <tr>
+                <td class="label">Present Address <span class="req">*</span></td>
+                <td class="input"><textarea></textarea></td>
+                <td class="label">Permanent Address <span class="req">*</span></td>
+                <td class="input"><textarea></textarea></td>
+            </tr>
+
+            <tr>
+                <td class="label">State <span class="req">*</span></td>
+                <td class="input"><select><option>GUJARAT</option></select></td>
+                <td class="label">State <span class="req">*</span></td>
+                <td class="input"><select><option>GUJARAT</option></select></td>
+            </tr>
+
+            <tr>
+                <td class="label">District <span class="req">*</span></td>
+                <td class="input"><select><option>Select</option></select></td>
+                <td class="label">District <span class="req">*</span></td>
+                <td class="input"><select><option>Select</option></select></td>
+            </tr>
+
+            <tr>
+                <td class="label">Taluka <span class="req">*</span></td>
+                <td class="input"><select></select></td>
+                <td class="label">Taluka <span class="req">*</span></td>
+                <td class="input"><select></select></td>
+            </tr>
+
+            <tr>
+                <td class="label">PIN Code <span class="req">*</span></td>
+                <td class="input"><input type="text"></td>
+                <td class="label">Pin Code <span class="req">*</span></td>
+                <td class="input"><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Mobile No <span class="req">*</span></td>
+                <td class="input">
+                    <input type="text">
+                    <div class="comm-note">SMS Alert મેળવવા માટે<br>(OTP Will be Sent to Verify Mobile No)</div>
+                </td>
+                <td class="label">Email <span class="req">*</span></td>
+                <td class="input">
+                    <input type="email">
+                    <div class="comm-note">Registration Details Will be Sent to EMAIL</div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label">Re-Type Mobile No <span class="req">*</span></td>
+                <td class="input"><input type="text"></td>
+                <td class="label">Re-Type Email <span class="req">*</span></td>
+                <td class="input"><input type="email"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Nationality <span class="req">*</span></td>
+                <td class="input"><input type="text" value="Indian" style="width:120px"></td>
+                <td class="label"></td>
+                <td class="input"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- OTHER DETAILS -->
+    <div class="section other-details">
+        <div class="section-title">Other Details (અન્ય માહિતી)</div>
+        <table class="form-table other-table">
+            <tr>
+                <td class="label">શું તમે સમાનમાતા વહેલાથી ગુણ મેળવો છો? <span class="req">*</span></td>
+                <td class="input">
+                    <label><input type="radio" name="benefit"> Yes</label>
+                    <label><input type="radio" name="benefit"> No</label>
+                </td>
+
+                <td class="label">Name of Sports</td>
+                <td class="input"><select><option>Select</option></select></td>
+
+                <td class="label">Sport Level</td>
+                <td class="input"><select><option>Select</option></select></td>
+            </tr>
+
+            <tr>
+                <td class="label">Physically Challenged</td>
+                <td class="input" colspan="5">
+                    <div class="pc-list">
+                        <label><input type="checkbox"> Blindness</label>
+                        <label><input type="checkbox"> Deaf &amp; Dumb</label>
+                        <label><input type="checkbox"> Not Applicable</label>
+                        <label><input type="checkbox"> Low Vision</label>
+                        <label><input type="checkbox"> Hearing Handicap</label>
+                        <label><input type="checkbox"> Orthopedics (OA, OL, BL, OAL)</label>
+                        <label><input type="checkbox"> Other</label>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label">Widow <span class="req">*</span></td>
+                <td class="input">
+                    <label><input type="radio" name="widow"> Yes</label>
+                    <label><input type="radio" name="widow"> No</label>
+                </td>
+                <td class="label">Widow Certificate No.</td>
+                <td class="input"><input type="text"></td>
+                <td class="label">Widow Certificate Date</td>
+                <td class="input"><input type="text" placeholder="(dd/mm/yyyy)"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Ex-Soldier (Army, Navy, Air Force)</td>
+                <td class="input">
+                    <label><input type="radio" name="exsoldier"> Yes</label>
+                    <label><input type="radio" name="exsoldier"> No</label>
+                </td>
+                <td class="label">From Date</td>
+                <td class="input"><input type="text" placeholder="(dd/mm/yyyy)"></td>
+                <td class="label">To Date</td>
+                <td class="input"><input type="text" placeholder="(dd/mm/yyyy)"></td>
+            </tr>
+
+            <tr>
+                <td class="label">ExServicemen Identity Card No.</td>
+                <td class="input"><input type="text"></td>
+                <td class="label">Currently working as Gujarat State Government Employee?</td>
+                <td class="input">
+                    <label><input type="radio" name="gemp"> Yes</label>
+                    <label><input type="radio" name="gemp"> No</label>
+                </td>
+                <td class="label">Joining Date in Government Service</td>
+                <td class="input"><input type="text" placeholder="(dd/mm/yyyy)"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Name of Department (પદની નામ)</td>
+                <td class="input" colspan="5"><input type="text" style="width:98%"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- LANGUAGE DETAILS + PHOTO INSTRUCTIONS -->
+    <div class="section language-upload">
+        <div class="section-title">Language Details (ભાષાની માહિતી)</div>
+        <div class="section-body row">
+            <div class="lang-col">
+                <table class="form-table lang-table">
+                    <tr>
+                        <th style="width:40%">Language Proficiency</th>
+                        <th style="width:20%">Read</th>
+                        <th style="width:20%">Write</th>
+                        <th style="width:20%">Speak</th>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="English" class="lang-input"></td>
+                        <td><input type="checkbox"></td>
+                        <td><input type="checkbox"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="Hindi" class="lang-input"></td>
+                        <td><input type="checkbox"></td>
+                        <td><input type="checkbox"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="Gujarati" class="lang-input"></td>
+                        <td><input type="checkbox"></td>
+                        <td><input type="checkbox"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="instr-col">
+                <div class="instr-box">
+                    <strong>Photo અને Signature Upload કરવા માટેની સૂચનાઓ : -</strong>
+                    <ol>
+                        <li>Photo ફાઇલ JPG ફોર્મેટમાં અપલોડ કરો.</li>
+                        <li>Photo નું માપ 5 સે.મી. x 3.6 સે.મી. હોવું જોઈએ.</li>
+                        <li>Photo અને Signature ની Size 15 KB થી વધારે ન હોવી જોઈએ.</li>
+                        <li>Signature માં 2.5 સે.મી. પહોળાઈ અને 7.5 સે.મી. લંબાઈ હોવી જોઈએ.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- UPLOAD PHOTO -->
+    <div class="section upload-section">
+        <div class="section-title">Upload Photograph/ફોટો અપલોડ કરો</div>
+        <div class="upload-body">
+            <div class="note-small">Note : Quality of Photograph should be Good Enough to Be Identifiable and Acceptable.</div>
+            <div class="upload-row">
+                <input type="file" class="file-input">
+                <button class="upload-btn">Upload</button>
+            </div>
+            <div class="caption">ફોટો નું માપ : 5 સે.મી. x 3.6 સે.મી.  અને Photo ની Size 15 KB થી વધારે રાખવી નહી.</div>
+        </div>
+    </div>
+
+    <!-- UPLOAD SIGNATURE -->
+    <div class="section upload-section">
+        <div class="section-title">Upload Signature/સહી અપલોડ કરો</div>
+        <div class="upload-body">
+            <div class="note-small">Note : Please Sign on White Paper with Dark Pen and Scan it in JPG format.</div>
+            <div class="upload-row">
+                <input type="file" class="file-input">
+                <button class="upload-btn">Upload</button>
+            </div>
+            <div class="caption">સહી નું માપ : 2.5 સે.મી. પહોળાઈ અને 7.5 સે.મી. લંબાઈ.</div>
+        </div>
+    </div>
+
+    <!-- DECLARATION -->
+    <div class="section declaration-section">
+        <div class="section-title">Declaration</div>
+        <div class="declaration-body">
+            <p class="declaration-text">
+આધી હું પુષ્ટીરૂપે જાણું છું કે ઉપર ڄاڻેલ તમામ વિગતો મારા જ્ઞાન મુજબ સાચી છે
+નોટ: ONE TIME REGISTRATION એ માત્ર ઉમેદવારોને સહાય કરવા માટેની વ્યવસ્થા છે.
+ONE TIME REGISTRATION માં દેવાયેલાં OJAS માં Online નોંધણી દરમિયાન આપત્તિ થાય તો અરજી કરવામાં મદદ થશે.
+ઉમેદવારો OJAS દ્વારા પ્રક્રીયા સમય હોય ત્યારે OTR અથવા OTR વગર પોતાની અરજીને જનરલ કરવા માટે જવાબદાર રહેશે.
+            </p>
+            <div class="decl-choices">
+                <label><input type="radio" name="declare"> Yes</label>
+                <label><input type="radio" name="declare"> No</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- CAPTCHA -->
+    <div class="section captcha-section">
+        <div class="section-title">Captcha</div>
+        <div class="captcha-row">
+            <div class="captcha-box">3PR78</div>
+            <div class="captcha-input"><input type="text" placeholder=""></div>
+        </div>
+    </div>
+
+    <!-- SAVE -->
+    <div class="footer">
+        <button class="save-btn">Save</button>
+    </div>
+
+</div>
+
+</body>
+</html>

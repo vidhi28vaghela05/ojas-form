@@ -6,16 +6,14 @@ body {
 }
 
 
-.top-bar {
-  background: #f7f7f7;
-  border-bottom: 1px solid #ccc;
-  font-size: 15px;
-  padding: 10px 20px;
-  display: flex;
-  justify-content: space-between;
-}
-/* Center main regions to match screenshot */
-.top-bar,
+/* top-bar full width with centered inner content */
+.top-bar { background:#fff; border-bottom:1px solid #e9e9e9; font-size:12px }
+.top-bar .top-inner { max-width:1000px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:6px 14px }
+.top-bar .sitemap { font-size:12px; color:#333; font-weight:600 }
+.top-bar .font-controls { display:flex; gap:6px }
+.top-bar .font-controls span { border:1px solid #d9534f; padding:4px 6px; color:#c33; background:#fff; border-radius:2px }
+
+/* Center main regions to match screenshot (top-bar kept full width) */
 .ojas-header,
 .nav-bar,
 .note,
@@ -48,46 +46,27 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 20px;
-  border-bottom: 2px solid #003366;
+  padding: 14px 12px;
+  background: #fff;
 }
 
-.logo img {
-  height: 80px;
-}
+.ojas-header .logo img { height: 86px }
 
-.header-text {
-  text-align: left;
-}
-
-.header-text h1 {
-  margin: 0;
-  font-size: 22px;
-  color: #003366;
-  font-weight: bold;
-}
+.header-text { text-align:left; flex:1; margin:0 18px }
+.header-text h1 { margin:0; font-size:28px; color:#0b2c6b; font-weight:800; letter-spacing:0.4px }
 
 /* Ensure header logos and text align like screenshot */
 .ojas-header { padding:12px 20px }
 .logo img { display:block }
 .header-text { margin: 0 16px }
 
-.header-text p {
-  margin: 4px 0 0;
-  font-size: 14px;
-}
+.header-text p { margin:6px 0 0; font-size:15px; color:#0b2c6b }
 
-/* NAVBAR */
-.navbar {
-  background-color: #003366;
-  color: white;
-  padding: 10px 15px;
-  font-size: 14px;
-}
-
-.navbar span {
-  margin: 0 5px;
-}
+/* NAV BAR - use UL/LI for proper spacing */
+.nav-bar { background-color:#184d7b; border-top:2px solid #133d61; border-bottom:2px solid #133d61 }
+.nav-bar ul { margin:0; padding:0 6px; list-style:none; display:flex; align-items:center }
+.nav-bar li { color:#fff; padding:12px 18px; border-right:1px solid rgba(255,255,255,0.06); font-size:14px }
+.nav-bar li a { color:#fff; text-decoration:none; display:block }
 
 /* NOTE */
 .note {
